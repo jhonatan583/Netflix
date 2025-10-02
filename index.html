@@ -30,16 +30,25 @@
         <h2>Perguntas frequentes</h2>
         <button id="botao-pergunta">O que é a Netflix? <img id="imagem-pergunta" src="/img/fechar.svg"></button>
         <div id="pergunta">
-            <p class="paragrafo-pergunta">Netflix é uma plataforma de streaming que oferece uma ampla seleção de filmes, séries e
+            <p class="paragrafo-pergunta">Netflix é uma plataforma de streaming que oferece uma ampla seleção de
+                filmes, séries e
                 documentários.</p>
-                <br>
+            <br>
             <p class="paragrafo-pergunta">você pode assistir online ou baixar para assistir quando e onde quiser.</p>
         </div>
 
     </div>
 </body>
 <script>
-  
+    let botaoPergunta = document.getElementById("botao-pergunta");
+    let menu = document.getElementById("pergunta");
+
+    function botao() {
+        menu.style.display = "block";
+    }
+
+    botaopergunta.addEventListener("click", botao)
 
 </script>
+
 </html>
