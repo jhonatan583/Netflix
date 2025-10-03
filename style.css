@@ -101,6 +101,11 @@ h2{
    
 }
 
+#imagem-pergunta-girar {
+    float: right;
+    margin-top: 8px;
+    transform: rotate(90deg);
+}
 #imagem-pergunta{
     float: right;
     margin-top: 8px;
